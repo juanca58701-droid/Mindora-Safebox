@@ -1,0 +1,153 @@
+/* css/styles.css */
+:root{
+  /* NUEVA PALETA MINDORA */
+  --turquesa: #3CB6C9;        /* Principal */
+  --azul-petroleo: #1F6F8B;   /* Secundario */
+  --blanco-humo: #F5F7F8;     /* Fondo claro */
+  --gris-oscuro: #2E2E2E;     /* Texto principal */
+
+  /* Asignación general */
+  --bg-main: var(--blanco-humo);
+  --title: var(--azul-petroleo);
+  --brand: var(--turquesa);
+  --card-bg: #FFFFFF;
+}
+
+/* Base */
+body{
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background-color: var(--bg-main);
+  margin: 0;
+  color: var(--gris-oscuro);
+}
+
+/* Navbar */
+.navbar{
+  background-color: #FFFFFF !important;
+}
+
+.navbar-brand{
+  color: var(--turquesa) !important;
+  font-weight: 700;
+  letter-spacing: .5px;
+}
+
+.nav-link{
+  color: var(--gris-oscuro) !important;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link.active{
+  color: var(--turquesa) !important;
+}
+
+/* Hero */
+.hero{
+  background: linear-gradient(
+    135deg,
+    var(--turquesa),
+    var(--azul-petroleo)
+  );
+  color: #FFFFFF;
+  border-radius: 18px;
+  padding: 48px 24px;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5, h6,
+.section-title{
+  font-weight: 700;
+  letter-spacing: .2px;
+  color: var(--title);
+}
+
+/* Cards generales */
+.card{
+  background-color: var(--card-bg);
+  border-radius: 16px;
+  border: none;
+  transition: all .3s ease;
+}
+
+.card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* Product card */
+.product-card{
+  background-color: #FFFFFF;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.product-card h5{
+  color: var(--azul-petroleo);
+}
+
+.product-card p{
+  color: var(--gris-oscuro);
+}
+
+/* Botón principal */
+.btn-primary{
+  background-color: var(--turquesa);
+  border-color: var(--turquesa);
+  color: #FFFFFF;
+}
+
+.btn-primary:hover{
+  background-color: var(--azul-petroleo);
+  border-color: var(--azul-petroleo);
+}
+
+/* Botón outline */
+.btn-outline-primary{
+  border-color: var(--turquesa);
+  color: var(--turquesa);
+}
+
+.btn-outline-primary:hover{
+  background-color: var(--turquesa);
+  color: #FFFFFF;
+}
+
+/* Badge */
+.badge.bg-primary{
+  background-color: var(--azul-petroleo) !important;
+}
+
+/* Footer */
+footer{
+  background: #FFFFFF;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+/* Logo Navbar */
+.logo-navbar{
+  height: 45px;   /* Ajusta tamaño aquí */
+  width: auto;
+  object-fit: contain;
+}
+
+/* Producto tipo banner */
+.product-banner{
+  border-radius: 20px;
+  transition: all .3s ease;
+}
+
+.product-banner:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+/* Imagen superior */
+.product-img{
+  height: 260px;
+  object-fit: cover;
+}
+
+/* Ajuste visual */
+.product-banner .card-body{
+  background: #FFFFFF;
+}
